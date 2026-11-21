@@ -16,3 +16,10 @@ A desktop ebook reader for Debian and Ubuntu, with a local library,
 OPDS catalogs and a multilingual GTK interface.
 
 [Download Malferma Libro](https://github.com/gagafes/malferma-libro/releases/latest) · [User guide](https://github.com/gagafes/malferma-libro/blob/main/docs/MANUAL.en.md)
+
+### [Ceratopsian Dark for Xfce](https://github.com/gagafes/ceratopsian-xfce)
+
+A graphite and matte blue-grey theme for Xfce on Debian 13, with GTK styles,
+icons, cursors and matching wallpapers for the desktop, GRUB and Plymouth.
+
+[Download Ceratopsian](https://github.com/gagafes/ceratopsian-xfce/releases/latest) · [Documentation](https://github.com/gagafes/ceratopsian-xfce#readme)
