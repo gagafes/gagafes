@@ -1,25 +1,13 @@
-# Andrey Popovich
+## Linux desktop projects
 
-## Projects
+**[Malferma Libro](https://github.com/gagafes/malferma-libro)**  
+GTK ebook reader with a local library and OPDS catalogs. Runs on Debian 13 and Ubuntu 24.04.  
+[Download DEB](https://github.com/gagafes/malferma-libro/releases/latest) · [User guide](https://github.com/gagafes/malferma-libro/blob/main/docs/MANUAL.en.md)
 
-### [Malferma Libro](https://github.com/gagafes/malferma-libro)
+**[Blind Pew](https://github.com/gagafes/blind-pew)**  
+Offline transliteration for GNOME and Xfce on Debian 13 and Ubuntu 24.04.  
+[Download DEB](https://github.com/gagafes/blind-pew/releases/latest) · [Setup and language support](https://github.com/gagafes/blind-pew#readme)
 
-A desktop ebook reader for Debian and Ubuntu, with a local library,
-OPDS catalogs and a multilingual GTK interface.
-
-[Download Malferma Libro](https://github.com/gagafes/malferma-libro/releases/latest) · [User guide](https://github.com/gagafes/malferma-libro/blob/main/docs/MANUAL.en.md)
-
-### [Blind Pew](https://github.com/gagafes/blind-pew)
-
-Offline transliteration for Debian and Ubuntu, with GNOME and Xfce integration.
-Choose from 9 input profiles for 8 languages on QWERTY or QWERTZ keyboards.
-Press F12 or scroll over the tray icon to turn transliteration on or off.
-
-[Download Blind Pew](https://github.com/gagafes/blind-pew/releases/latest) · [Documentation](https://github.com/gagafes/blind-pew#readme)
-
-### [Ceratopsian Dark for Xfce](https://github.com/gagafes/ceratopsian-xfce)
-
-A graphite and matte blue-grey theme for Xfce on Debian 13, with GTK styles,
-icons, cursors and matching wallpapers for the desktop, GRUB and Plymouth.
-
-[Download Ceratopsian](https://github.com/gagafes/ceratopsian-xfce/releases/latest) · [Documentation](https://github.com/gagafes/ceratopsian-xfce#readme)
+**[Ceratopsian Dark for Xfce](https://github.com/gagafes/ceratopsian-xfce)**  
+Dark desktop theme for Xfce 4.20 on Debian 13, with matching icons, cursors and wallpapers.  
+[Download DEB](https://github.com/gagafes/ceratopsian-xfce/releases/latest) · [Desktop preview](https://github.com/gagafes/ceratopsian-xfce/blob/main/previews/desktop.png) · [Install guide](https://github.com/gagafes/ceratopsian-xfce#install)
