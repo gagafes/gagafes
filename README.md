@@ -7,7 +7,3 @@ GTK ebook reader with a local library and OPDS catalogs. Runs on Debian and Ubun
 **[Blind Pew](https://github.com/gagafes/blind-pew)**  
 Offline transliteration for GNOME and Xfce on Debian and Ubuntu.  
 [Download DEB](https://github.com/gagafes/blind-pew/releases/latest) · [Setup and language support](https://github.com/gagafes/blind-pew#readme)
-
-**[Ceratopsian Dark for Xfce](https://github.com/gagafes/ceratopsian-xfce)**  
-Dark desktop theme for Xfce, with matching icons, cursors and wallpapers.  
-[Download DEB](https://github.com/gagafes/ceratopsian-xfce/releases/latest) · [Desktop preview](https://github.com/gagafes/ceratopsian-xfce/blob/main/previews/desktop.png) · [Install guide](https://github.com/gagafes/ceratopsian-xfce#install)
