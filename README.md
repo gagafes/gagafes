@@ -12,5 +12,5 @@ Offline transliteration for GNOME and Xfce on Debian and Ubuntu.
 [Download](https://github.com/gagafes/blind-pew/releases/latest) · [Setup and language support](https://github.com/gagafes/blind-pew#readme)
 
 **[Ceratopsian](https://github.com/gagafes/ceratopsian)**  
-Compact dark and light themes for Xfce 4.20 on Debian 13, with matching icons, window borders, cursors, terminal palettes and wallpapers.  
+Compact dark and light themes for Xfce 4.20, with matching icons, window borders, cursors, terminal palettes and wallpapers.  
 [Download](https://github.com/gagafes/ceratopsian/releases/latest) · [Gallery](https://github.com/gagafes/ceratopsian#gallery) · [Install a DEB](https://github.com/gagafes/ceratopsian#install-a-deb)
