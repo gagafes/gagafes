@@ -8,7 +8,7 @@ Formats · EPUB, MOBI (DRM-free), FB2, FB2.ZIP, TXT, PDF, DjVu, HTML, XHTML, Mar
 [Download](https://github.com/gagafes/malferma-libro/releases/latest) · [User guide](https://github.com/gagafes/malferma-libro/blob/main/docs/MANUAL.en.md)
 
 **[Blind Pew](https://github.com/gagafes/blind-pew)**  
-Offline transliteration for GNOME and Xfce on Debian and Ubuntu.  
+Offline transliteration for GNOME and Xfce.
 [Download](https://github.com/gagafes/blind-pew/releases/latest) · [Setup and language support](https://github.com/gagafes/blind-pew#readme)
 
 **[Ceratopsian](https://github.com/gagafes/ceratopsian)**  
